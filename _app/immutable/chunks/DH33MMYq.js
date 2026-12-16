@@ -1,0 +1,2 @@
+import{n as e,o as t}from"./DnZG7Qdl.js";function n(n,r=e){let i=e=>e===t.Newline||r[e]===1,a=0;for(let e=0;e<n.length;e++)i(n.kind[e]??t.EOF)||a++;let o=new Uint16Array(a),s=new Uint32Array(a),c=new Uint32Array(a),l=new Uint32Array(a),u=new Uint8Array(a),d=0,f=1;for(let e=0;e<n.length;e++){let r=n.kind[e]??t.EOF;r===t.Newline&&(f=1),i(r)||(o[d]=r,s[d]=n.start[e]??0,c[d]=n.end[e]??0,l[d]=e,u[d]=f,f=0,d++)}return{kind:o,start:s,end:c,index:l,lineStart:u,length:a}}var r=24;function i(e){let t=e.split(`
+`,1)[0]??``;return t.length>r||t!==e?`${t.slice(0,r)}…`:t}export{n,i as t};

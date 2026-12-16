@@ -1,0 +1,1 @@
+import{t as e}from"./BueFk7HQ.js";function t(t,n){if(typeof t==`string`)return e(t,{},n);let r=t.markdown===!0;return e(r?t.label.slice(1,-1):t.label,{markdown:r},n)}export{t};

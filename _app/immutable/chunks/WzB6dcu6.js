@@ -1,0 +1,1 @@
+function e(e,t={}){let n=typeof e.ascii==`object`&&e.ascii!==null?e.ascii:{},r=e=>t[e]??n[e],i=r(`maxWidth`);return{charset:r(`charset`)===`ascii`?`ascii`:`unicode`,padding:r(`padding`)===`roomy`?`roomy`:`compact`,maxWidth:typeof i==`number`&&i>=1?Math.floor(i):void 0}}export{e as t};

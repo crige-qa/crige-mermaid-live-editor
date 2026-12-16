@@ -1,0 +1,1 @@
+import{o as e}from"./DnZG7Qdl.js";var t=Object.freeze({[e.EOF]:`Other`,[e.Newline]:`Other`,[e.Comment]:`Comment`,[e.Directive]:`Meta`,[e.Space]:`Other`,[e.Error]:`Other`});function n(e,n){let r={...t};for(let t of Object.keys(n))r[e[t]]=n[t];return Object.freeze(r)}export{n as t};

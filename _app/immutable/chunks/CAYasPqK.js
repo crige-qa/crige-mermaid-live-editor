@@ -1,0 +1,1 @@
+var e=`KANBAN_ITEM_WITHOUT_COLUMN`,t=`KANBAN_DECORATION_BEFORE_ITEM`,n=`KANBAN_DATA_EMPTY`,r=`KANBAN_SHAPE`,i=`KANBAN_CONFIG_IGNORED`,a=`KANBAN_PRIORITY`,o=[`Very High`,`High`,`Low`,`Very Low`],s=`Medium`,c=new Set(o),l=new Set([...o,s]),u=e=>c.has(e),d=e=>l.has(e);export{n as a,a as c,i,r as l,u as n,t as o,d as r,e as s,o as t};

@@ -1,0 +1,1 @@
+import{o as e}from"./DnZG7Qdl.js";function t(t,n){t.recovering();let r=t.start,i=r;for(;t.kind!==e.EOF&&n[t.kind]!==1;)i=t.end,t.next();return{start:r,end:i}}export{t};

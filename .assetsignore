@@ -1,0 +1,4 @@
+*.map
+README.md
+LICENSE
+wrangler.jsonc

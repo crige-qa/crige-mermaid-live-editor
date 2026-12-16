@@ -1,0 +1,1 @@
+import{i as e,r as t}from"./CmHDfQHE.js";function n(n,r,i){let a=new e;return t(a,0,0,r.text),a.toString()}export{n as ascii};
